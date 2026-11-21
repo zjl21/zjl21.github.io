@@ -7,15 +7,16 @@
     en: "About Me"
     zh: "个人概况"
   template: "about.html"
-- id: "news"
-  anchor: "-news"
-  heading:
-    en: "🔥 News"
-    zh: "🔥 最新动态"
-  navigation:
-    en: "News"
-    zh: "最新动态"
-  template: "news.html"
+# News is temporarily hidden. Uncomment this block to restore the section and navigation link.
+# - id: "news"
+#   anchor: "-news"
+#   heading:
+#     en: "🔥 News"
+#     zh: "🔥 最新动态"
+#   navigation:
+#     en: "News"
+#     zh: "最新动态"
+#   template: "news.html"
 - id: "education"
   anchor: "-educations"
   heading:
