@@ -1,5 +1,16 @@
 # Each award keeps its English and Chinese title/note together. Keep its ID when reordering.
 
+- id: 2026-public-service-scholarship
+  year: "2026"
+  en:
+    title: >-
+      <strong>Scholarship for Public Service Excellence</strong>, School of Biomedical Engineering, Tsinghua University.
+    note: ""
+  zh:
+    title: >-
+      清华大学生物医学工程学院<strong>公共服务优秀奖学金</strong>。
+    note: ""
+
 - id: 2026-comprehensive-scholarship
   year: "2026"
   en:

@@ -1,5 +1,12 @@
 # Add a new entry at the top. IDs describe events; existing IDs never need renumbering.
 
+- id: 2026-11-20-public-service-scholarship
+  date: "2026-11-20"
+  en: >-
+    🎉🎉 Awarded <strong>Scholarship for Public Service Excellence</strong> by the School of Biomedical Engineering, Tsinghua University!
+  zh: >-
+    🎉🎉 获得清华大学生物医学工程学院<strong>公共服务优秀奖学金</strong>！
+
 - id: 2026-10-20-comprehensive-scholarship
   date: "2026-10-20"
   en: >-
