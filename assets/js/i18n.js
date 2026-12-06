@@ -128,6 +128,37 @@
     }
   }
 
+  var honors = document.querySelector('.honors-list');
+  if (honors) {
+    var priorityHonorIds = JSON.parse(honors.getAttribute('data-honor-priority-ids') || '[]');
+    priorityHonorIds.reverse().forEach(function (id) {
+      var item = document.getElementById('honor-' + id);
+      if (item && item.parentElement === honors) honors.prepend(item);
+    });
+    var additionalHonors = Array.from(honors.querySelectorAll('[data-honor-default-visible="false"]'));
+    if (additionalHonors.length) {
+      additionalHonors.forEach(function (item) { honors.appendChild(item); });
+      var honorsToggle = document.createElement('button');
+      honorsToggle.type = 'button';
+      honorsToggle.className = 'show-more-button honors-show-more';
+      honorsToggle.setAttribute('aria-controls', honors.id);
+      var showingAllHonors = false;
+      function updateHonors() {
+        additionalHonors.forEach(function (item) { item.hidden = !showingAllHonors; });
+        honorsToggle.dataset.i18n = showingAllHonors ? 'honors.less' : 'honors.more';
+        english.set(honorsToggle, dictionary[honorsToggle.dataset.i18n].en);
+        honorsToggle.setAttribute('aria-expanded', String(showingAllHonors));
+        translateElement(honorsToggle);
+      }
+      honors.insertAdjacentElement('afterend', honorsToggle);
+      honorsToggle.addEventListener('click', function () {
+        showingAllHonors = !showingAllHonors;
+        updateHonors();
+      });
+      updateHonors();
+    }
+  }
+
   document.querySelectorAll('.collapsible-trigger').forEach(function (trigger, index) {
     var target = trigger.nextElementSibling;
     if (!target || !target.classList.contains('collapsible-target')) return;

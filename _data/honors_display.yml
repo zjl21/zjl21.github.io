@@ -1,0 +1,11 @@
+# Keep all awards from these years visible when the list is collapsed.
+default_visible_years:
+  - "2026"
+
+# Keep these important awards visible first, in this order. IDs come from honors.yml.
+default_visible_ids:
+  - 2024-national-scholarship
+  - 2023-national-scholarship
+  - 2025-beijing-outstanding-graduate
+  - 2025-tsinghua-outstanding-graduate
+  - 2025-future-scholars-scholarship

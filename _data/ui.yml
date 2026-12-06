@@ -17,6 +17,12 @@ news.more:
 news.less:
   en: "Show less"
   zh: "收起动态"
+honors.more:
+  en: "Show more"
+  zh: "查看更多"
+honors.less:
+  en: "Show less"
+  zh: "收起"
 page.home:
   en: "Homepage"
   zh: "个人主页"

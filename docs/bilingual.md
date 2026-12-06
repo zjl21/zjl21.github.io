@@ -13,6 +13,7 @@
 | 实习经历 | [`_data/internships.yml`](../_data/internships.yml) |
 | 论文、会议摘要与分类 | [`_data/publications.yml`](../_data/publications.yml) |
 | 荣誉与奖励 | [`_data/honors.yml`](../_data/honors.yml) |
+| 荣誉默认展示范围 | [`_data/honors_display.yml`](../_data/honors_display.yml) |
 | 受邀报告 | [`_data/talks.yml`](../_data/talks.yml) |
 | 项目资助 | [`_data/funding.yml`](../_data/funding.yml) |
 | 学术服务、期刊审稿 | [`_data/service.yml`](../_data/service.yml) |
@@ -45,6 +46,10 @@
 ## 荣誉与奖励
 
 `_data/honors.yml` 中的 `year` 保存年份，`en.title` / `zh.title` 保存奖项名称，`en.note` / `zh.note` 保存补充说明。没有说明时写 `note: ""`。说明会自动与奖项名称左对齐，不用添加空格或 `&nbsp;`。
+
+默认展示范围在 `_data/honors_display.yml` 中设置：`default_visible_ids` 中的重要奖项会按配置顺序优先显示，`default_visible_years` 中的年份会展示全部奖项。目前先展示国家奖学金、北京市和清华大学优秀本科毕业生、未来学者奖学金，再展示全部 2026 年奖项。
+
+其他奖项通过列表下方的“查看更多 / Show more”展开，追加在默认奖项之后，可再次收起。切换语言会保留展开状态；没有 JavaScript 时仍会展示完整列表。新增 2026 年奖项会自动进入默认列表；调整年份、重点奖项及其顺序只需修改展示配置，不用更改模板。
 
 ## 新增论文
 

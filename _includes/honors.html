@@ -1,6 +1,10 @@
-<ul class="honors-list">
+<ul id="honors-list" class="honors-list" data-honor-priority-ids="{{ site.data.honors_display.default_visible_ids | jsonify | escape }}">
   {% for honor in site.data.honors %}
-  <li id="honor-{{ honor.id }}">
+  {% assign default_visible = false %}
+  {% if site.data.honors_display.default_visible_years contains honor.year or site.data.honors_display.default_visible_ids contains honor.id %}
+    {% assign default_visible = true %}
+  {% endif %}
+  <li id="honor-{{ honor.id }}" data-honor-default-visible="{{ default_visible }}">
     <div class="honor-row">
       <em class="honor-year">{{ honor.year }}</em>
       <div class="honor-body">
